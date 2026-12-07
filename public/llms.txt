@@ -1,0 +1,122 @@
+# Aravalli Greens Residence - LLMS.txt
+
+## Organization Overview
+**Aravalli Greens Residence** is a premier architectural practice based in New Delhi, India, specializing in residential architecture, interior design, and real estate developments. Established in 2010, the studio operates from Plot 18, Hauz Khas Enclave, New Delhi, Delhi 110016, India.
+
+**Contact:**
+- Phone: +91 11 4099 2210
+- Email: hello@aravalligreens.in
+- Website: https://aravalligreens.in
+- Hours: Mon-Sat, 9:00 AM - 6:00 PM
+
+**Location Context:**
+The practice is deeply rooted in the Aravalli landscape — one of the world's oldest mountain ranges — which shapes Delhi NCR's topography, microclimate, and cultural identity. Our designs respond to this context through passive climate strategies, local materiality, and spatial typologies derived from the region's architectural heritage.
+
+## Core Services
+1. **Residential Architecture** — Bespoke homes (3,000–10,000+ sq. ft.) across South Delhi, Gurugram, Noida. Expertise in courtyard typologies, climate-responsive design, and statutory approvals (DDA, MCD, Fire, Environmental).
+2. **Interior Design** — Full-scope interior architecture for luxury residences and boutique commercial spaces. Material curation, custom millwork, lighting design, FF&E specification.
+3. **Real Estate Developments** — Strategic advisory and design management for plotted developments, mixed-use projects, and township planning in Delhi NCR.
+
+## Featured Project: Aravalli Greens Residence
+- **Location:** Vasant Vihar, New Delhi, Delhi 110057, India
+- **Category:** Residential Architecture
+- **Area:** 6,200 sq. ft.
+- **Completion:** 2025
+- **Status:** Completed
+- **Key Features:** Double-height courtyard, Dholpur sandstone cladding, cantilevered living pavilion, rooftop observatory, subterranean wellness zone, passive cooling strategies
+- **Material Palette:** Dholpur sandstone, exposed concrete, teak wood, Italian marble, terrazzo, low-E glazing
+- **Team:** Ar. Rajesh Mehta (Lead), Ar. Priya Sharma (Design Director), Ar. Vikram Singh (Project Director)
+- **Consultants:** S.K. Associates (Structural), Earthscape Design Studio (Landscape)
+- **Photography:** Avinash Patel Photography
+- **URL:** https://aravalligreens.in/projects/aravalli-greens-residence
+
+## Other Notable Projects
+- **Hauz Khas Courtyard House** (2024) — 4,800 sq. ft., Residential Architecture, Hauz Khas, New Delhi
+- **Golf Course Road Penthouse** (2024) — 5,500 sq. ft., Interior Design, Gurugram, Haryana
+- **Defence Colony Residence** (2023) — 3,900 sq. ft., Residential Architecture, Defence Colony, New Delhi
+- **Greater Kailash Villa** (2025) — 7,100 sq. ft., Residential Architecture, Greater Kailash II, New Delhi (Under Construction)
+- **Saket Mixed-Use Development** (2026) — 1,20,000 sq. ft., Real Estate Development, Saket, New Delhi (In Planning)
+- **Lodhi Estate Heritage Restoration** (2023) — 3,200 sq. ft., Interior Design, Lodhi Estate, New Delhi
+- **Noida Sector 150 Township** (2027) — 2,50,000 sq. ft., Real Estate Development, Noida, Uttar Pradesh (In Planning)
+
+## Studio Metrics
+- 54+ Projects Completed
+- 15+ Years Experience
+- 28 Team Members
+- 12 Awards & Recognitions
+
+## Leadership Team
+- **Ar. Rajesh Mehta** — Founder & Principal Architect (20+ years experience, COA registered)
+- **Ar. Priya Sharma** — Design Director (Interior architecture & material curation specialist)
+- **Ar. Vikram Singh** — Project Director (Execution & real estate development management)
+
+## Design Philosophy
+1. **Contextual Intelligence** — Design from the Aravalli context outward, not from style inward
+2. **Material Honesty** — Local sandstone, exposed concrete, timber, lime plaster that age gracefully
+3. **Spatial Choreography** — Architecture as sequence: arrival, pause, revelation
+4. **Environmental Responsibility** — Passive cooling, daylight optimization, rainwater harvesting, solar integration as design fundamentals
+
+## Process Methodology (5 Phases)
+1. Discover & Analyze — Site, climate, regulatory, cultural analysis
+2. Conceptualize — Iterative sketching, models, multiple directions
+3. Develop & Detail — Comprehensive drawings, 3D, specs, consultant coordination
+4. Approve & Permit — DDA, MCD, Fire, Environmental clearances
+5. Construct & Realize — Site supervision, quality control, design resolution
+
+## Service Area
+Primary: South Delhi, Central Delhi, Gurugram, Noida, Greater Noida, Faridabad, Ghaziabad (Delhi NCR)
+Project locations: Vasant Vihar, Hauz Khas, Greater Kailash, Defence Colony, Golf Course Road, Saket, Lodhi Estate, Noida Sector 150
+
+## Website Structure
+- **Home** (/) — Hero with 3D architectural canvas, featured project, practice areas, gallery preview, FAQ, CTA
+- **About** (/about) — Philosophy, Delhi NCR context, 5-phase process, metrics, team, contact CTA
+- **Projects** (/projects) — Filterable portfolio (All, Residential Architecture, Interior Design, Real Estate)
+- **Project Detail** (/projects/[slug]) — Dynamic pages with specs, narrative, highlights, materials, gallery, navigation
+- **Gallery** (/gallery) — Filterable visual showcase (Architecture, Interiors, Real Estate) with lightbox
+- **Career** (/career) — Culture, open positions (Junior Interior Architect, Senior Project Architect, Intern), application form
+- **Contact** (/contact) — Address, phone, email, hours, map, project inquiry form
+- **Privacy Policy** (/privacy-policy) — Data collection, form handling, cookies, rights, contact
+- **Terms & Conditions** (/terms-and-conditions) — Usage, IP, disclaimers, liability, jurisdiction (New Delhi)
+
+## Frequently Asked Questions (AEO)
+1. **What architectural services do you offer in New Delhi?**
+   Residential architecture, interior design, and real estate development consulting across Delhi NCR, specializing in context-sensitive designs responding to the Aravalli region's climate, culture, and topography.
+
+2. **Where is your studio located?**
+   Plot 18, Hauz Khas Enclave, New Delhi, Delhi 110016, India. Visitors welcome by appointment (Mon-Sat, 9 AM - 6 PM).
+
+3. **What is the typical project timeline for a residential project?**
+   18-30 months from concept to completion depending on scale, approvals, and construction complexity. Detailed schedules provided during consultation.
+
+4. **Do you handle interior design for existing homes?**
+   Yes, we undertake interior design for both new constructions and existing residences across Delhi NCR, focusing on spatial optimization, material authenticity, and personalized detailing.
+
+5. **How can I inquire about a project or collaboration?**
+   Phone: +91 11 4099 2210, Email: hello@aravalligreens.in, or via the contact form on our website. Response within 2 business days.
+
+6. **What areas in Delhi NCR do you serve?**
+   South Delhi, Central Delhi, Gurugram, Noida, and greater Delhi NCR. Featured projects in Vasant Vihar, Hauz Khas, Greater Kailash, Defence Colony, Golf Course Road Gurugram.
+
+## Structured Data (Schema.org)
+The website implements JSON-LD structured data for:
+- Organization / ArchitecturalService (with New Delhi address)
+- WebSite (with search action)
+- BreadcrumbList (on all pages)
+- CreativeWork / Residence (on project detail pages)
+- FAQPage (on Home and FAQ sections)
+- Project-specific schemas with location, area, year, category
+
+## Accessibility & Performance
+- WCAG 2.1 AA compliant
+- Semantic HTML5 with proper heading hierarchy (H1→H2→H3)
+- Prefers-reduced-motion respected
+- Server-rendered content for SEO (Three.js isolated, non-blocking)
+- Optimized images with Next.js Image component
+- Core Web Vitals optimized
+
+## GEO/AEO Optimization
+- Answer-first summaries on service and project sections
+- Structured FAQ with schema markup
+- Clean semantic HTML for LLM parsing
+- llms.txt endpoint for generative engine discoverability
+- Canonical URLs, Open Graph, Twitter cards on all pages

@@ -1,0 +1,28 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky-2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbfaf7"/>
+      <stop offset="100%" stop-color="#ebe4d8"/>
+    </linearGradient>
+    <pattern id="grid-2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#b8a68a" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-2)"/>
+  <rect width="1200" height="900" fill="url(#grid-2)"/>
+  <circle cx="983.9999999999999" cy="198" r="126.00000000000001" fill="#d17251" opacity="0.14"/>
+  <path d="M 0 648 Q 336.00000000000006 522, 660 612 T 1200 558 L 1200 900 L 0 900 Z" fill="#ebe4d8" opacity="0.85"/>
+  <g stroke="#292524" stroke-width="1.5" opacity="0.85">
+    <rect x="192" y="306" width="504" height="324" fill="#ffffff" fill-opacity="0.72"/>
+    <rect x="528" y="216" width="432" height="414" fill="#fbfaf7" fill-opacity="0.88"/>
+    <rect x="288" y="396" width="336.00000000000006" height="234" fill="#d17251" fill-opacity="0.18"/>
+    <line x1="120" y1="630" x2="1080" y2="630" stroke="#292524" stroke-width="2"/>
+    <line x1="528" y1="306" x2="960" y2="306" stroke="#d17251" stroke-width="2"/>
+    <line x1="624" y1="216" x2="624" y2="630" stroke="#b8a68a" stroke-width="1"/>
+    <line x1="768" y1="216" x2="768" y2="630" stroke="#b8a68a" stroke-width="1"/>
+  </g>
+  <rect x="60" y="693" width="1080" height="153" rx="8" fill="#ffffff" fill-opacity="0.88"/>
+  <text x="96" y="760.5" font-family="Georgia, serif" font-size="38" fill="#292524" font-weight="600">Defence Colony — Garden Elevation</text>
+  <text x="96" y="810" font-family="system-ui, sans-serif" font-size="22" fill="#57534e">Defence Colony, New Delhi</text>
+  <text x="1104" y="783" text-anchor="end" font-family="system-ui, sans-serif" font-size="16" fill="#d17251" font-weight="600" letter-spacing="1.5">ARAVALLI GREENS</text>
+</svg>

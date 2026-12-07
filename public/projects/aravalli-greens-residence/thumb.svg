@@ -1,0 +1,28 @@
+<svg width="600" height="450" viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky-0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf7f2"/>
+      <stop offset="100%" stop-color="#efe7d9"/>
+    </linearGradient>
+    <pattern id="grid-0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#c2ae8a" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="450" fill="url(#sky-0)"/>
+  <rect width="600" height="450" fill="url(#grid-0)"/>
+  <circle cx="491.99999999999994" cy="99" r="63.00000000000001" fill="#be5a3c" opacity="0.14"/>
+  <path d="M 0 324 Q 168.00000000000003 261, 330 306 T 600 279 L 600 450 L 0 450 Z" fill="#efe7d9" opacity="0.85"/>
+  <g stroke="#292524" stroke-width="1.5" opacity="0.85">
+    <rect x="96" y="153" width="252" height="162" fill="#ffffff" fill-opacity="0.72"/>
+    <rect x="264" y="108" width="216" height="207" fill="#faf7f2" fill-opacity="0.88"/>
+    <rect x="144" y="198" width="168.00000000000003" height="117" fill="#be5a3c" fill-opacity="0.18"/>
+    <line x1="60" y1="315" x2="540" y2="315" stroke="#292524" stroke-width="2"/>
+    <line x1="264" y1="153" x2="480" y2="153" stroke="#be5a3c" stroke-width="2"/>
+    <line x1="312" y1="108" x2="312" y2="315" stroke="#c2ae8a" stroke-width="1"/>
+    <line x1="384" y1="108" x2="384" y2="315" stroke="#c2ae8a" stroke-width="1"/>
+  </g>
+  <rect x="30" y="346.5" width="540" height="76.5" rx="8" fill="#ffffff" fill-opacity="0.88"/>
+  <text x="48" y="380.25" font-family="Georgia, serif" font-size="19" fill="#292524" font-weight="600">Aravalli Greens Residence</text>
+  <text x="48" y="405" font-family="system-ui, sans-serif" font-size="11" fill="#57534e">Vasant Vihar, New Delhi</text>
+  <text x="552" y="391.5" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#be5a3c" font-weight="600" letter-spacing="1.5">ARAVALLI GREENS</text>
+</svg>
